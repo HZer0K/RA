@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RA</string>
+    <string name="stop_audio_capture">Stop Audio Capture</string>
+    <string name="start_audio_capture">Start Audio Capture</string>
+</resources>
