@@ -11,6 +11,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
 
 import java.io.File;
+import java.text.SimpleDateFormat;
+import java.util.Date;
+import java.util.Locale;
 
 public class MainActivity extends AppCompatActivity {
     private static final int REQUEST_RECORD_AUDIO_PERMISSION = 200;
@@ -60,7 +63,9 @@ public class MainActivity extends AppCompatActivity {
             recordDir.mkdirs();
         }
         // 添加时间戳确保文件名唯一
-        String outputPath = new File(recordDir, "raCapture_" + System.currentTimeMillis() + ".pcm").getAbsolutePath();
+        SimpleDateFormat sdf = new SimpleDateFormat("yyyyMMdd_HHmmss", Locale.getDefault());
+        String timestamp = sdf.format(new Date());
+        String outputPath = new File(recordDir, "raCapture_" + timestamp + ".pcm").getAbsolutePath();
 
         // 启动服务并将结果数据传递给服务
         Intent serviceIntent = new Intent(this, AudioCaptureService.class);
