@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name">RA</string>
-    <string name="stop_audio_capture">Stop Audio Capture</string>
-    <string name="start_audio_capture">Start Audio Capture</string>
+    <string name="stop_audio_capture">停止录制</string>
+    <string name="start_audio_capture">开始录制</string>
+    <string name="start_audio_playback">播放</string>
+    <string name="record_files">已录制文件:</string>
 </resources>
